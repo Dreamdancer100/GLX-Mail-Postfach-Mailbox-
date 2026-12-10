@@ -81,6 +81,48 @@ Support: **info@glx-tools.de**
 
 ---
 
+<!-- glx-inhalt:start -->
+## 🔍 Was steckt drin
+
+Das GLX Mail Postfach läuft auf dem **[GLX Mail Server](https://github.com/Dreamdancer100/GLX-Mail-Server)**, den GLX Tools für dich betreibt, unter **mail-app.glx-tools.de**. Du bekommst also dieselbe Webanwendung wie beim eigenen Server – nur ohne eigenen Server.
+
+### 📧 Deine Adresse und die Anmeldung
+
+- ✉️ **Eigene Adresse** `name@post.glx-tools.de`.
+- 📝 **So kommst du zum Postfach**:
+  1. Auf der [Registrierungsseite](https://mail-app.glx-tools.de/registrieren.html) deine bisherige E-Mail-Adresse eintragen.
+  2. Du bekommst einen Link (24 Stunden gültig, nur einmal nutzbar).
+  3. Dort Namen, Wunschadresse und zweimal dein Passwort eintragen (mindestens 10 Zeichen mit Buchstaben und Ziffern).
+  4. Das Postfach wird sofort angelegt – **14 Tage kostenlos testen**.
+- 🧩 **Schutz vor Robotern ohne Google**: Schiebe-Puzzle statt Captcha, verstecktes Fallenfeld, Mindestzeit beim Ausfüllen, höchstens 3 Anfragen je Stunde, je E-Mail-Adresse nur eine Testphase.
+
+### 📱 Überall dabei
+
+- 🌐 Im Browser – im **GLX Browser, Chrome, Edge, Firefox oder Safari** – oder als **App** mit eigenem Symbol: am PC über Edge oder Chrome, am iPhone über Safari > „Zum Home-Bildschirm“, an Android über Chrome.
+- ✈️ **Offline** lesen und ordnen, Änderungen werden übertragen, sobald wieder Netz da ist.
+- 🔔 **Push-Mitteilungen** bei neuer Mail und für Termin-Erinnerungen.
+- 👆 Wischen, langes Drücken und Ziehen am Handy, frei belegbare Wisch-Aktionen.
+
+### ✉️ Mails, Kalender, Kontakte
+
+- 📮 Neben der GLX-Adresse **weitere Konten** per IMAP/SMTP einbinden (z. B. web.de, GMX, Gmail, T-Online, Outlook, iCloud) – Servereinstellungen werden automatisch gefunden.
+- ✍️ Signaturen, Textbausteine, E-Mail-Hintergründe, GIFs, Übersetzen in 31 Sprachen, Rechtschreibprüfung in 19 Sprachen.
+- 📅 **Kalender** mit Demnächst, Monat, Woche und Liste, Kalenderwochen, Nextcloud-, iCloud- und CalDAV-Kalender, `.ics`-Abos und -Import, Geburtstage, zwei Erinnerungen je Termin mit 20 Tönen.
+- 👥 **Adressbuch** mit Import aus vCard (Outlook, Apple, Google, Thunderbird, Handy), CSV (Outlook, Google, Thunderbird) und LDIF; Export als vCard 4.0.
+- 🛡️ **Spam an GLX Mail Guard melden**, **GLX Sicherheitscheck** für Adressen und Links.
+- 💾 **Automatische Sicherung** (stündlich bis monatlich, die letzten 5 Stände, verschlüsselt), Mails mit einem Klick zurückholen.
+- 🎨 **12 Designs** (GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel, Hoher Kontrast), Deutsch und Englisch, Schrift und Symbole bis 200 %.
+
+### 🔗 Zusammen mit GLX Mail für Windows
+
+- 🪟 In [GLX Mail für Windows](https://github.com/Dreamdancer100/GLX-Mail-Windows) startest du direkt im Willkommensfenster mit „**Neues Postfach bei GLX Tools**“ oder trägst dein vorhandenes Postfach mit „Hier anmelden“ als Konto ein.
+- 🔄 Windows und Postfach tauschen Mailkonten, Kontakte, Kalender und gemeinsame Einstellungen (Design, Sprache, Signaturen, Textbausteine …) aus.
+- 📱 In Windows einen **QR-Code** erzeugen, mit dem Handy scannen – schon hast du dein Postfach als App auf dem Handy.
+- 🖥️ Wer lieber alles selbst betreibt, nimmt den [GLX Mail Server](https://github.com/Dreamdancer100/GLX-Mail-Server) mit demselben Funktionsumfang auf dem eigenen Webspace.
+<!-- glx-inhalt:end -->
+
+---
+
 <!-- glx-family:start -->
 ## 🧭 Die GLX Programmfamilie
 
