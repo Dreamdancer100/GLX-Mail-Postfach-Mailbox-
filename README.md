@@ -10,7 +10,7 @@
 
 ![Service](https://img.shields.io/badge/Service-Hosted%20by%20GLX%20Tools-0082C9)
 ![Trial](https://img.shields.io/badge/Free%20trial-14%20days-yellow)
-![Price](https://img.shields.io/badge/License-€24.90%20%2F%20year-2ea44f)
+![Price](https://img.shields.io/badge/License-€24.99%20%2F%20year-2ea44f)
 ![Made by](https://img.shields.io/badge/made%20by-Dreamdancer100-8b0000)
 
 </div>
@@ -57,7 +57,8 @@ GLX Mail Postfach is the hosted option for users who want the GLX Mail web appli
 ## 🧪 Trial & License
 
 - **14-day free trial** — set up the mailbox and try the available features.
-- **Annual license: €24.90 per year.**
+- **Annual license: €24.99 per year.**
+- **Storage: 5 GB per mailbox.**
 - After the trial expires, synchronization is disabled until the annual license is purchased.
 
 ---

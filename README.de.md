@@ -10,7 +10,7 @@
 
 ![Dienst](https://img.shields.io/badge/Dienst-Hosting%20bei%20GLX%20Tools-0082C9)
 ![Testversion](https://img.shields.io/badge/Kostenlos%20testen-14%20Tage-yellow)
-![Preis](https://img.shields.io/badge/Lizenz-24,90%20€%20%2F%20Jahr-2ea44f)
+![Preis](https://img.shields.io/badge/Lizenz-24,99%20€%20%2F%20Jahr-2ea44f)
 ![Erstellt von](https://img.shields.io/badge/erstellt%20von-Dreamdancer100-8b0000)
 
 </div>
@@ -57,7 +57,8 @@ GLX Mail Postfach ist die gehostete Lösung für alle, die die GLX-Mail-Webanwen
 ## 🧪 Testphase & Lizenz
 
 - **14 Tage kostenlose Testphase** – richte dein Postfach ein und teste die verfügbaren Funktionen.
-- **Jahreslizenz: 24,90 € pro Jahr.**
+- **Jahreslizenz: 24,99 € pro Jahr.**
+- **Speicherplatz: 5 GB pro Postfach.**
 - Nach Ablauf der Testphase wird die Synchronisierung deaktiviert, bis die Jahreslizenz erworben wurde.
 
 ---
